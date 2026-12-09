@@ -129,7 +129,7 @@ The project focuses on implementing game mechanics and programming concepts usin
 - Responsive website interface.
 
 **Technologies:** HTML, CSS, JavaScript
-### <a href="https://github.com/hammairawan/broke-blokes"><img src="https://img.shields.io/badge/BROKE_BLOKES-FFFFFF?style=flat&logo=github&logoColor=black" alt="BROKE BLOKES"></a>
+### <a href="https://github.com/hammairawan/broke-blokes"><img src="https://img.shields.io/badge/BROKE_BLOKES-EEEEEE?style=flat&logo=github&logoColor=white" alt="BROKE BLOKES"></a>
 
 ---
 ## 🌱 Currently Learning
