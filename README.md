@@ -1,7 +1,7 @@
  <p align="center">
   <a href="https://git.io/typing-svg">
     <img 
-      src="https://readme-typing-svg.demolab.com?font=Caveat&weight=600&size=150&duration=3500&pause=1200&center=true&vCenter=true&width=1400&height=220&color=F7DF1E&repeat=false&lines=Hi!%2C+I'm+Hammair+" 
+      src="https://readme-typing-svg.demolab.com?font=Caveat&weight=600&size=150&duration=3500&pause=1200&center=true&vCenter=true&width=1400&height=220&color=0277BD&repeat=false&lines=Hi!%2C+I'm+Hammair+" 
       alt="Typing Quote" 
     />
   </a>
@@ -9,7 +9,7 @@
 <p align="center" style="margin-top:12px;">
   <img 
     alt="Currently Learning" 
-    src="https://img.shields.io/badge/Currently%20Learning-C++%20|%20SFML-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" 
+    src="https://img.shields.io/badge/Currently%20Learning-C++%20|%20SFML-0277BD?style=for-the-badge&logo=javascript&logoColor=black" 
   />
 </p>
 <p align="center">
@@ -163,7 +163,7 @@ Apart from programming, I enjoy:
 
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=hammairawan&theme=transparent&hide_border=true&ring=F7DF1E&fire=F7DF1E&currStreakLabel=F7DF1E" width="95%" alt="GitHub Contribution Streak" />
+  <img src="https://streak-stats.demolab.com?user=hammairawan&theme=transparent&hide_border=true&ring=0277BD&fire=0277BD&currStreakLabel=0277BD" width="95%" alt="GitHub Contribution Streak" />
 </p>
 
 ---
