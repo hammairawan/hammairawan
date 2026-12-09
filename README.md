@@ -12,21 +12,15 @@
     src="https://img.shields.io/badge/Currently%20Learning-JavaScript%20|%20Python-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" 
   />
 </p>
+<p align="center">
+  <i>Building technology, solving problems, and creating impactful digital experiences.</i>
+</p>
 
 <p align="center" style="margin-top:12px;">
   <img 
     alt="Location"
     src="https://img.shields.io/badge/Isb%20PAK-0A0A0A?style=for-the-badge&logo=googlemaps&logoColor=white"
   />
-</p>
-<p align="center">
-  <i>Building technology, solving problems, and creating impactful digital experiences.</i>
-</p>
-
-<p align="center">
-  <a href="https://github.com/hammairawan">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
 </p>
 
 ---
