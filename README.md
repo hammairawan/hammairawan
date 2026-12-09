@@ -1,13 +1,13 @@
  <p align="center">
   <a href="https://git.io/typing-svg">
     <img 
-      src="https://readme-typing-svg.demolab.com?font=Caveat&weight=600&size=150&duration=3500&pause=1200&center=true&vCenter=true&width=1400&height=220&color=58A6FF&repeat=false&lines=Hi!%2C+I'm+Hammair+Ahmed" 
+      src="https://readme-typing-svg.demolab.com?font=Caveat&weight=600&size=150&duration=3500&pause=1200&center=true&vCenter=true&width=1400&height=220&color=58A6FF&repeat=false&lines=Hi!%2C+I'm+Hammair+" 
       alt="Typing Quote" 
     />
   </a>
 </p>
 <h3 align="center">
-  BSCS Student @ FAST-NUCES Islamabad
+  BSCS Student --> FAST-NUCES Islamabad
 </h3>
 <p align="center">
   <i>Building technology, solving problems, and creating impactful digital experiences.</i>
