@@ -107,6 +107,7 @@ The project focuses on implementing game mechanics and programming concepts usin
 - Game logic and collision handling.
 
 **Technologies:** C++, SFML 2.6.1
+### <a href="https://github.com/hammairawan/vice-project-doom"><img src="https://img.shields.io/badge/VICE_PROJECT_DOOM-0D1117?style=flat&logo=github&logoColor=white" alt="VICE PROJECT DOOM"></a>
 
 ---
 
