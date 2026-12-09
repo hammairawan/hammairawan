@@ -155,11 +155,6 @@ Apart from programming, I enjoy:
 ## `$ github_activity`
 
 <p align="center">
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=hammairawan&show_icons=true&hide_border=true&bg_color=00000000&title_color=FF8C42&icon_color=FF8C42&text_color=808080" width="49%" alt="GitHub Stats" />
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=hammairawan&layout=compact&hide_border=true&bg_color=00000000&title_color=FF8C42&text_color=808080" width="49%" alt="Most Used Languages" />
-</p>
-
-<p align="center">
   <img src="https://streak-stats.demolab.com?user=hammairawan&theme=transparent&hide_border=true&ring=FF8C42&fire=FF8C42&currStreakLabel=FF8C42" width="95%" alt="GitHub Contribution Streak" />
 </p>
 
