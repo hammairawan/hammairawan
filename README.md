@@ -110,7 +110,9 @@ The project focuses on implementing game mechanics and programming concepts usin
 
 ---
 
-### 02. <a href="https://github.com/hammairawan/broke-blokes">BROKE BLOKES</a>
+### <h3>
+  🟡 02. <a href="https://github.com/hammairawan/broke-blokes" style="color:#F7DF1E; text-decoration:none;">BROKE BLOKES ↗</a>
+</h3>
 
 <p>
   <img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white" />
