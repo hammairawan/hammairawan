@@ -25,7 +25,7 @@
 
 ---
 
-## cout<<"whoami"; 
+## 👩‍💻 About Me
 
 I'm Hammair Ahmed, a Computer Science student at **FAST National University (FAST-NUCES), Islamabad**.
 
@@ -43,7 +43,7 @@ I believe in learning by building, experimenting, and improving with every proje
 
 ---
 
-## `$ education`
+## 🎓 Education
 
 <details>
 <summary><b>FAST-NUCES Islamabad</b> — BS Computer Science</summary>
@@ -57,7 +57,7 @@ I believe in learning by building, experimenting, and improving with every proje
 
 ---
 
-## `$ tech_stack`
+## 🛠️ Tech Stack
 
 ### Programming Languages
 
@@ -86,7 +86,7 @@ I believe in learning by building, experimenting, and improving with every proje
 
 ---
 
-## `$ featured_projects`
+## 💻 Featured Projects
 
 ### 01. VICE: PROJECT DOOM
 
@@ -135,7 +135,7 @@ The project focuses on implementing game mechanics and programming concepts usin
 
 ---
 
-## `$ currently_learning`
+## 🌱 Currently Learning
 
 - Data Structures and Algorithms.
 - Object-Oriented Programming in C++.
@@ -147,7 +147,7 @@ The project focuses on implementing game mechanics and programming concepts usin
 
 ---
 
-## `$ beyond_the_code`
+## 🎨 Beyond the Code
 
 Apart from programming, I enjoy:
 
@@ -159,13 +159,22 @@ Apart from programming, I enjoy:
 
 ---
 
-## `$ github_activity`
+## 📊 GitHub Analytics
+
+<div align="center">
+<h2>My contribution</h2>
+
+![GitHub Snake](https://raw.githubusercontent.com/hammairawan/snake1/refs/heads/main/github-user-contribution.svg) 
+
+
+<img src="https://i.imgur.com/dBaSKWF.gif" height="40" width="100%">
+<div align="center">
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=hammairawan&theme=transparent&hide_border=true&ring=F7DF1E&fire=F7DF1E&currStreakLabel=F7DF1E" width="95%" alt="GitHub Contribution Streak" />
 </p>
 
-## `$ let's_connect`
+## 🤝 Let's Connect
 
 <p align="center">
   <a href="https://github.com/hammairawan">
