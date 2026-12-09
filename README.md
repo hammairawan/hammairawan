@@ -1,7 +1,7 @@
  <p align="center">
   <a href="https://git.io/typing-svg">
     <img 
-      src="https://readme-typing-svg.demolab.com?font=Caveat&weight=600&size=150&duration=3500&pause=1200&center=true&vCenter=true&width=1400&height=220&color=58A6FF&repeat=false&lines=Hi!%2C+I'm+Hammair+" 
+      src="https://readme-typing-svg.demolab.com?font=Caveat&weight=600&size=150&duration=3500&pause=1200&center=true&vCenter=true&width=1400&height=220&color=F7DF1E&repeat=false&lines=Hi!%2C+I'm+Hammair+" 
       alt="Typing Quote" 
     />
   </a>
@@ -162,7 +162,7 @@ Apart from programming, I enjoy:
 ## `$ github_activity`
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=hammairawan&theme=transparent&hide_border=true&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF" width="95%" alt="GitHub Contribution Streak" />
+  <img src="https://streak-stats.demolab.com?user=hammairawan&theme=transparent&hide_border=true&ring=F7DF1E&fire=F7DF1E&currStreakLabel=F7DF1E" width="95%" alt="GitHub Contribution Streak" />
 </p>
 
 ## `$ let's_connect`
