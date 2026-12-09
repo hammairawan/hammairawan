@@ -19,7 +19,7 @@
 <p align="center" style="margin-top:12px;">
   <img 
     alt="Location"
-    src="https://img.shields.io/badge/RWP%|%20PAK-0A0A0A?style=for-the-badge&logo=googlemaps&logoColor=white"
+    src="https://img.shields.io/badge/RWP%20PAK-0A0A0A?style=for-the-badge&logo=googlemaps&logoColor=white"
   />
 </p>
 
