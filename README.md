@@ -25,7 +25,7 @@
 
 ---
 
-## `$ whoami`
+## cout<<"whoami"; 
 
 I'm Hammair Ahmed, a Computer Science student at **FAST National University (FAST-NUCES), Islamabad**.
 
