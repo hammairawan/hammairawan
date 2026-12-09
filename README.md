@@ -24,7 +24,6 @@
 </p>
 
 <img src="https://i.imgur.com/dBaSKWF.gif" height="40" width="100%" alt="Yellow separator">
-<div align="center">
 
 ## 👩‍💻 About Me
 
@@ -43,7 +42,6 @@ My current journey revolves around:
 I believe in learning by building, experimenting, and improving with every project.
 
 <img src="https://i.imgur.com/dBaSKWF.gif" height="40" width="100%" alt="Yellow separator">
-<div align="center">
 
 ## 🎓 Education
 
@@ -58,7 +56,6 @@ I believe in learning by building, experimenting, and improving with every proje
 </details>
 
 <img src="https://i.imgur.com/dBaSKWF.gif" height="40" width="100%" alt="Yellow separator">
-<div align="center">
 
 ## 🛠️ Tech Stack
 
@@ -88,7 +85,6 @@ I believe in learning by building, experimenting, and improving with every proje
 </p>
 
 <img src="https://i.imgur.com/dBaSKWF.gif" height="40" width="100%" alt="Yellow separator">
-<div align="center">
 
 ## 💻 Featured Projects
 
@@ -138,7 +134,6 @@ The project focuses on implementing game mechanics and programming concepts usin
 **Technologies:** HTML, CSS, JavaScript
 
 <img src="https://i.imgur.com/dBaSKWF.gif" height="40" width="100%" alt="Yellow separator">
-<div align="center">
 
 ## 🌱 Currently Learning
 
@@ -151,7 +146,6 @@ The project focuses on implementing game mechanics and programming concepts usin
 - Problem-solving and logical thinking.
 
 <img src="https://i.imgur.com/dBaSKWF.gif" height="40" width="100%" alt="Yellow separator">
-<div align="center">
 
 ## 🎨 Beyond the Code
 
@@ -164,7 +158,6 @@ Apart from programming, I enjoy:
 - 💡 Turning creative ideas into practical projects.
 
 <img src="https://i.imgur.com/dBaSKWF.gif" height="40" width="100%" alt="Yellow separator">
-<div align="center">
 
 ## 📊 GitHub Analytics
 
@@ -179,7 +172,6 @@ Apart from programming, I enjoy:
 </p>
 
 <img src="https://i.imgur.com/dBaSKWF.gif" height="40" width="100%" alt="Yellow separator">
-<div align="center">
 
 ## 🤝 Let's Connect
 
