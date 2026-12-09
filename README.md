@@ -23,7 +23,7 @@
   />
 </p>
 
-<hr color="#F7DF1E">
+---
 
 ## 👩‍💻 About Me
 
@@ -41,8 +41,7 @@ My current journey revolves around:
 
 I believe in learning by building, experimenting, and improving with every project.
 
-<hr color="#F7DF1E">
-
+---
 ## 🎓 Education
 
 <details>
@@ -55,8 +54,7 @@ I believe in learning by building, experimenting, and improving with every proje
 
 </details>
 
-<hr color="#F7DF1E">
-
+---
 ## 🛠️ Tech Stack
 
 ### Programming Languages
@@ -84,8 +82,7 @@ I believe in learning by building, experimenting, and improving with every proje
   <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,ps,ai" />
 </p>
 
-<hr color="#F7DF1E">
-
+---
 ## 💻 Featured Projects
 
 ### 01. VICE: PROJECT DOOM
@@ -133,8 +130,7 @@ The project focuses on implementing game mechanics and programming concepts usin
 
 **Technologies:** HTML, CSS, JavaScript
 
-<hr color="#F7DF1E">
-
+---
 ## 🌱 Currently Learning
 
 - Data Structures and Algorithms.
@@ -145,8 +141,7 @@ The project focuses on implementing game mechanics and programming concepts usin
 - Software engineering fundamentals.
 - Problem-solving and logical thinking.
 
-<hr color="#F7DF1E">
-
+---
 ## 🎨 Beyond the Code
 
 Apart from programming, I enjoy:
@@ -157,8 +152,7 @@ Apart from programming, I enjoy:
 - 🚀 Exploring new technologies.
 - 💡 Turning creative ideas into practical projects.
 
-<hr color="#F7DF1E">
-
+---
 ## 📊 GitHub Analytics
 
 <h2>My contribution</h2>
@@ -170,7 +164,7 @@ Apart from programming, I enjoy:
   <img src="https://streak-stats.demolab.com?user=hammairawan&theme=transparent&hide_border=true&ring=F7DF1E&fire=F7DF1E&currStreakLabel=F7DF1E" width="95%" alt="GitHub Contribution Streak" />
 </p>
 
-<hr color="#F7DF1E">
+---
 
 ## 🤝 Let's Connect
 
