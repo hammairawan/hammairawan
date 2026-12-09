@@ -23,9 +23,7 @@
   />
 </p>
 
-<p align="center">
-  <img src="assets/yellow-divider.svg" width="100%" alt="Yellow divider"/>
-</p>
+<hr color="#F7DF1E">
 
 ## 👩‍💻 About Me
 
@@ -43,9 +41,7 @@ My current journey revolves around:
 
 I believe in learning by building, experimenting, and improving with every project.
 
-<p align="center">
-  <img src="assets/yellow-divider.svg" width="100%" alt="Yellow divider"/>
-</p>
+<hr color="#F7DF1E">
 
 ## 🎓 Education
 
@@ -59,9 +55,7 @@ I believe in learning by building, experimenting, and improving with every proje
 
 </details>
 
-<p align="center">
-  <img src="assets/yellow-divider.svg" width="100%" alt="Yellow divider"/>
-</p>
+<hr color="#F7DF1E">
 
 ## 🛠️ Tech Stack
 
@@ -90,9 +84,7 @@ I believe in learning by building, experimenting, and improving with every proje
   <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,ps,ai" />
 </p>
 
-<p align="center">
-  <img src="assets/yellow-divider.svg" width="100%" alt="Yellow divider"/>
-</p>
+<hr color="#F7DF1E">
 
 ## 💻 Featured Projects
 
@@ -141,9 +133,7 @@ The project focuses on implementing game mechanics and programming concepts usin
 
 **Technologies:** HTML, CSS, JavaScript
 
-<p align="center">
-  <img src="assets/yellow-divider.svg" width="100%" alt="Yellow divider"/>
-</p>
+<hr color="#F7DF1E">
 
 ## 🌱 Currently Learning
 
@@ -155,9 +145,7 @@ The project focuses on implementing game mechanics and programming concepts usin
 - Software engineering fundamentals.
 - Problem-solving and logical thinking.
 
-<p align="center">
-  <img src="assets/yellow-divider.svg" width="100%" alt="Yellow divider"/>
-</p>
+<hr color="#F7DF1E">
 
 ## 🎨 Beyond the Code
 
@@ -169,9 +157,7 @@ Apart from programming, I enjoy:
 - 🚀 Exploring new technologies.
 - 💡 Turning creative ideas into practical projects.
 
-<p align="center">
-  <img src="assets/yellow-divider.svg" width="100%" alt="Yellow divider"/>
-</p>
+<hr color="#F7DF1E">
 
 ## 📊 GitHub Analytics
 
@@ -184,9 +170,7 @@ Apart from programming, I enjoy:
   <img src="https://streak-stats.demolab.com?user=hammairawan&theme=transparent&hide_border=true&ring=F7DF1E&fire=F7DF1E&currStreakLabel=F7DF1E" width="95%" alt="GitHub Contribution Streak" />
 </p>
 
-<p align="center">
-  <img src="assets/yellow-divider.svg" width="100%" alt="Yellow divider"/>
-</p>
+<hr color="#F7DF1E">
 
 ## 🤝 Let's Connect
 
