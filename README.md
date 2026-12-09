@@ -23,7 +23,8 @@
   />
 </p>
 
----
+<img src="https://i.imgur.com/dBaSKWF.gif" height="40" width="100%" alt="Yellow separator">
+<div align="center">
 
 ## 👩‍💻 About Me
 
@@ -41,7 +42,8 @@ My current journey revolves around:
 
 I believe in learning by building, experimenting, and improving with every project.
 
----
+<img src="https://i.imgur.com/dBaSKWF.gif" height="40" width="100%" alt="Yellow separator">
+<div align="center">
 
 ## 🎓 Education
 
@@ -55,7 +57,8 @@ I believe in learning by building, experimenting, and improving with every proje
 
 </details>
 
----
+<img src="https://i.imgur.com/dBaSKWF.gif" height="40" width="100%" alt="Yellow separator">
+<div align="center">
 
 ## 🛠️ Tech Stack
 
@@ -84,7 +87,8 @@ I believe in learning by building, experimenting, and improving with every proje
   <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,ps,ai" />
 </p>
 
----
+<img src="https://i.imgur.com/dBaSKWF.gif" height="40" width="100%" alt="Yellow separator">
+<div align="center">
 
 ## 💻 Featured Projects
 
@@ -133,7 +137,8 @@ The project focuses on implementing game mechanics and programming concepts usin
 
 **Technologies:** HTML, CSS, JavaScript
 
----
+<img src="https://i.imgur.com/dBaSKWF.gif" height="40" width="100%" alt="Yellow separator">
+<div align="center">
 
 ## 🌱 Currently Learning
 
@@ -145,7 +150,8 @@ The project focuses on implementing game mechanics and programming concepts usin
 - Software engineering fundamentals.
 - Problem-solving and logical thinking.
 
----
+<img src="https://i.imgur.com/dBaSKWF.gif" height="40" width="100%" alt="Yellow separator">
+<div align="center">
 
 ## 🎨 Beyond the Code
 
@@ -157,22 +163,23 @@ Apart from programming, I enjoy:
 - 🚀 Exploring new technologies.
 - 💡 Turning creative ideas into practical projects.
 
----
+<img src="https://i.imgur.com/dBaSKWF.gif" height="40" width="100%" alt="Yellow separator">
+<div align="center">
 
 ## 📊 GitHub Analytics
 
 <div align="center">
 <h2>My contribution</h2>
 
-![GitHub Snake](https://raw.githubusercontent.com/hammairawan/snake1/refs/heads/main/github-user-contribution.svg) 
+![GitHub Snake](https://raw.githubusercontent.com/RaginiSingh2024/snake1/refs/heads/main/github-user-contribution.svg) 
 
-
-<img src="https://i.imgur.com/dBaSKWF.gif" height="40" width="100%">
-<div align="center">
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=hammairawan&theme=transparent&hide_border=true&ring=F7DF1E&fire=F7DF1E&currStreakLabel=F7DF1E" width="95%" alt="GitHub Contribution Streak" />
 </p>
+
+<img src="https://i.imgur.com/dBaSKWF.gif" height="40" width="100%" alt="Yellow separator">
+<div align="center">
 
 ## 🤝 Let's Connect
 
