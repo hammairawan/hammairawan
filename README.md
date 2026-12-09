@@ -119,6 +119,9 @@ The project focuses on implementing game mechanics and programming concepts usin
 </p>
 
 **A student-focused finance website designed around the everyday financial challenges of university students in Pakistan.**
+<a href="https://github.com/hammairawan/YOUR_REPOSITORY">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=hammairawan&repo=broke-blokes&theme=transparent&hide_border=true&title_color=F7DF1E" />
+</a>
 
 **Key features:**
 - Student budget calculator (Broke-O-Meter).
